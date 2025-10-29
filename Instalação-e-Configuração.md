@@ -42,8 +42,6 @@
 | `DB_CONNECT_TIMEOUT` | Não | `3` | Timeout em segundos para conexão via psycopg3. |
 | `DB_TCP_TIMEOUT` | Não | `2.5` | Timeout em segundos para teste TCP alternativo. |
 
-> Outros parâmetros de OpenTelemetry (`OTEL_EXPORTER_OTLP_ENDPOINT`, etc.) podem ser adicionados caso deseje instrumentar a aplicação.
-
 ## Configuração do PostgreSQL (opcional)
 1. Crie o banco de dados definido em `DB_NAME`.
 2. Execute os scripts SQL de `init/` para montar o schema e dados iniciais:
