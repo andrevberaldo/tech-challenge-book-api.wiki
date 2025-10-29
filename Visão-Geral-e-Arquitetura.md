@@ -1,5 +1,3 @@
-# Visão Geral e Arquitetura
-
 ## Objetivo do Projeto
 A Tech Challenge Book API expõe um catálogo de livros obtido via web scraping do site `books.toscrape.com`, oferecendo tanto rotas públicas de consulta quanto rotas privadas para operações de dados, estatísticas e preparação de insumos de Machine Learning. A API serve como referência de boas práticas de engenharia de dados e backend adotadas no desafio proposto.
 
