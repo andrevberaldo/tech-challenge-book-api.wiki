@@ -8,5 +8,4 @@ Documentação pronta para ser migrada para a aba **Wiki** do GitHub. Cada pági
 - [Exemplos de Chamadas](04-exemplos-http.md)
 - [Operação e Execução](05-operacao.md)
 
-> Copie e cole o conteúdo destes arquivos nas páginas correspondentes da Wiki para manter a documentação sincronizada com o código.
 
