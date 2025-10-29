@@ -1,6 +1,6 @@
 # Wiki • Tech Challenge Book API
 
-Documentação pronta para ser migrada para a aba **Wiki** do GitHub. Cada página cobre um aspecto específico do projeto:
+Cada página cobre um aspecto específico do projeto:
 
 - [Visão Geral e Arquitetura](01-visao-geral.md)
 - [Instalação e Configuração](02-instalacao-config.md)
