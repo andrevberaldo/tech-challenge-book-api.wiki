@@ -206,11 +206,11 @@ curl -X PUT -H "Authorization: Bearer $TOKEN" \
 - `202 Accepted`: `{ "message": "Data processing started in background" }`
 - `409 Conflict`: `{ "detail": "Data processing is already running" }`
 
-### Executar scrapper e monitorar status
+### Executar scraping e monitorar status
 ```bash
 curl -X PUT -H "Authorization: Bearer $TOKEN" \
-  http://localhost:4000/api/v1/scrapper
+  http://localhost:4000/api/v1/scraping/trigger
 
 curl -H "Authorization: Bearer $TOKEN" \
-  http://localhost:4000/api/v1/scrapper/status | jq
+  http://localhost:4000/api/v1/scraping/status | jq
 ```
