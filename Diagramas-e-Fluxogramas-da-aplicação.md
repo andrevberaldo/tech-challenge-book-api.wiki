@@ -1,3 +1,6 @@
+# Arquitetura Atual
+<img width="641" height="431" alt="arquiterua_atual" src="https://github.com/user-attachments/assets/c797dd82-7297-478f-8f01-21ccc6c8073b" />
+
 # Arquitetura para Escalabilidade Futura
 
 ```mermaid
@@ -68,6 +71,10 @@ Grafana/Prometheus]
     class CACHE,DB,STORAGE,QUEUE,REGISTRY data;
     class CI,MON,LOG,TRACE ops;
 ```
+
+# Fluxograma de Autenticação
+<img width="1211" height="384" alt="auth_flow" src="https://github.com/user-attachments/assets/5771b991-b458-48a8-9abf-1c9ec1407c8b" />
+
 
 # Pipeline: Ingestão → Processamento → API → Consumo
 
